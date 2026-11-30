@@ -27,7 +27,7 @@ def main():
 
     # 1. Time features
     df["hour"] = df["date_time"].dt.hour
-    df["day_of_week"] = df["date_time"].dt.dayofweek          # 0 = Monday, 6 = Sunday
+    df["day_of_week"] = df["date_time"].dt.day_of_week        # 0 = Monday, 6 = Sunday
     df["is_weekend"] = (df["day_of_week"] >= 5).astype(int)
     df["hour_sin"] = np.sin(2 * np.pi * df["hour"] / 24)       # cyclical encoding:
     df["hour_cos"] = np.cos(2 * np.pi * df["hour"] / 24)       # hour 23 is next to hour 0
