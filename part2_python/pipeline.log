@@ -16,3 +16,8 @@
 2026-11-30 14:21:20,114 | INFO | visualizations | Saved figure: part2_python/figures/1_traffic_by_hour.png
 2026-11-30 14:21:20,405 | INFO | visualizations | Saved figure: part2_python/figures/2_traffic_by_weather.png
 2026-11-30 14:21:20,750 | INFO | visualizations | Saved figure: part2_python/figures/3_temperature_vs_traffic.png
+2026-11-30 14:24:20,263 | INFO | traffic_cli | Command: date | Arguments: ['2016-09-05']
+2026-11-30 14:24:20,763 | INFO | traffic_cli | Command: peak | Arguments: []
+2026-11-30 14:24:21,275 | INFO | traffic_cli | Command: compare | Arguments: []
+2026-11-30 14:24:21,757 | INFO | traffic_cli | Command: date | Arguments: ['05/09/2016']
+2026-11-30 14:24:21,806 | ERROR | traffic_cli | Invalid date '05/09/2016' - please use the format YYYY-MM-DD
