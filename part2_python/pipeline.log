@@ -1,15 +1,14 @@
-2026-11-30 11:50:37,974 | INFO | pipeline | Loaded data: 48204 rows, 9 columns
-2026-11-30 11:50:37,975 | INFO | pipeline | All expected columns found
-2026-11-30 11:50:37,981 | WARNING | pipeline | Changed weather_description to lower case to fix inconsistent capitals
-2026-11-30 11:50:37,991 | INFO | pipeline | Converted date_time to datetime
-2026-11-30 11:50:37,996 | WARNING | pipeline | Dropped 7629 duplicate rows (same hour recorded more than once)
-2026-11-30 11:50:38,018 | WARNING | pipeline | Replaced 10 impossible temp values with the monthly median
-2026-11-30 11:50:38,019 | WARNING | pipeline | Replaced 1 impossible rain_1h values with the monthly median
-2026-11-30 11:50:38,143 | INFO | pipeline | Saved cleaned data: 40575 rows, 9 columns
-2026-11-30 14:14:11,595 | INFO | feature_engineering | Shape BEFORE feature engineering: 40575 rows, 9 columns
-2026-11-30 14:14:11,620 | INFO | feature_engineering | Added time features: hour, day_of_week, month, is_weekend, is_holiday, hour_sin, hour_cos
-2026-11-30 14:14:11,633 | INFO | feature_engineering | Added weather features: temp_c, is_raining, is_snowing, is_low_visibility + 11 one-hot weather columns
-2026-11-30 14:14:11,637 | INFO | feature_engineering | Added scaled features: temp_scaled, clouds_all_scaled, rain_1h_scaled
-2026-11-30 14:14:11,737 | INFO | feature_engineering | Added congestion_category (Low/Medium/High/Severe) using traffic volume quartiles
-2026-11-30 14:14:12,217 | INFO | feature_engineering | Shape AFTER feature engineering: 40575 rows, 35 columns
-2026-11-30 14:14:12,217 | INFO | feature_engineering | Saved features to part2_python/traffic_features.csv
+2026-11-30 14:17:35,135 | INFO | pipeline | Loaded data: 48204 rows, 9 columns
+2026-11-30 14:17:35,135 | INFO | pipeline | All expected columns found
+2026-11-30 14:17:35,142 | WARNING | pipeline | Changed weather_description to lower case to fix inconsistent capitals
+2026-11-30 14:17:35,154 | INFO | pipeline | Converted date_time to datetime
+2026-11-30 14:17:35,159 | WARNING | pipeline | Dropped 7629 duplicate rows (same hour recorded more than once)
+2026-11-30 14:17:35,198 | WARNING | pipeline | Replaced 10 impossible temp values with the monthly median
+2026-11-30 14:17:35,198 | WARNING | pipeline | Replaced 1 impossible rain_1h values with the monthly median
+2026-11-30 14:17:35,329 | INFO | pipeline | Saved cleaned data: 40575 rows, 9 columns
+2026-11-30 14:17:35,773 | INFO | feature_engineering | Shape BEFORE feature engineering: 40575 rows, 9 columns
+2026-11-30 14:17:35,780 | INFO | feature_engineering | Added time features: hour, day_of_week, is_weekend, hour_sin, hour_cos
+2026-11-30 14:17:35,805 | INFO | feature_engineering | Added weather features: 11 one-hot weather columns, is_raining, is_low_visibility
+2026-11-30 14:17:35,808 | INFO | feature_engineering | Added scaled features: temp_scaled, clouds_all_scaled
+2026-11-30 14:17:35,813 | INFO | feature_engineering | Added congestion_category (Low/Medium/High/Severe) using traffic volume quartiles
+2026-11-30 14:17:36,340 | INFO | feature_engineering | Shape AFTER feature engineering: 40575 rows, 30 columns
