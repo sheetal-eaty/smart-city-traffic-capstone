@@ -1,5 +1,4 @@
 # Task 3: Visualisation
-# Reads traffic_features.csv and saves 3 charts to the figures folder
 
 import logging
 import sys
