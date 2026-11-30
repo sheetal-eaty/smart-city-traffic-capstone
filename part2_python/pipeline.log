@@ -12,3 +12,7 @@
 2026-11-30 14:19:25,981 | INFO | feature_engineering | Added scaled features: temp_scaled, clouds_all_scaled
 2026-11-30 14:19:25,984 | INFO | feature_engineering | Added congestion_category (Low/Medium/High/Severe) using traffic volume quartiles
 2026-11-30 14:19:26,436 | INFO | feature_engineering | Shape AFTER feature engineering: 40575 rows, 30 columns
+2026-11-30 14:21:19,586 | INFO | visualizations | Loaded features: 40575 rows, 30 columns
+2026-11-30 14:21:20,114 | INFO | visualizations | Saved figure: part2_python/figures/1_traffic_by_hour.png
+2026-11-30 14:21:20,405 | INFO | visualizations | Saved figure: part2_python/figures/2_traffic_by_weather.png
+2026-11-30 14:21:20,750 | INFO | visualizations | Saved figure: part2_python/figures/3_temperature_vs_traffic.png
