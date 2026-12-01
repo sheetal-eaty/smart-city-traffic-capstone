@@ -27,3 +27,12 @@
 2026-12-01 02:44:26,837 | INFO | unsupervised | Rule: IF day=Weekday AND time=Morning_rush THEN congestion=Severe | confidence 0.82 | lift 3.29
 2026-12-01 02:44:26,837 | INFO | unsupervised | Rule: IF day=Weekday AND time=Morning_rush AND weather=Clouds THEN congestion=Severe | confidence 0.81 | lift 3.25
 2026-12-01 02:44:26,837 | INFO | unsupervised | Saved top rules to capstone_part3/association_rules.csv
+2026-12-01 02:46:40,923 | INFO | deep_learning | Loaded data: 32460 train rows, 8115 test rows
+2026-12-01 02:46:56,878 | INFO | deep_learning | Neural network (64-32 hidden units) | MAE = 299.8 | R2 = 0.935
+2026-12-01 02:46:56,884 | INFO | deep_learning | Saved neural network to capstone_part3/models/regression_NeuralNetwork.joblib
+2026-12-01 02:46:57,231 | INFO | deep_learning | SHAP importance | hour_cos | mean impact 1577 vehicles/hour
+2026-12-01 02:46:57,231 | INFO | deep_learning | SHAP importance | hour_sin | mean impact 535 vehicles/hour
+2026-12-01 02:46:57,231 | INFO | deep_learning | SHAP importance | is_weekend | mean impact 204 vehicles/hour
+2026-12-01 02:46:57,231 | INFO | deep_learning | SHAP importance | dow_sin | mean impact 180 vehicles/hour
+2026-12-01 02:46:57,231 | INFO | deep_learning | SHAP importance | dow_cos | mean impact 97 vehicles/hour
+2026-12-01 02:46:58,392 | INFO | deep_learning | Saved figure: capstone_part3/figures/shap_summary.png
