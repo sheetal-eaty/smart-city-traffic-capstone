@@ -1,3 +1,10 @@
 2026-12-01 02:39:00,077 | INFO | prepare_data | Loaded data: 40575 rows, 30 columns
 2026-12-01 02:39:00,114 | INFO | prepare_data | Created high_risk label: 2964 high-risk rows
 2026-12-01 02:39:00,506 | INFO | prepare_data | Saved capstone_part3/ml_dataset.csv: 40575 rows, 31 columns
+2026-12-01 02:41:45,966 | INFO | supervised_models | Loaded data: 40575 rows, using 20 features
+2026-12-01 02:41:45,967 | INFO | supervised_models | Train: 32460 rows | Test: 8115 rows
+2026-12-01 02:41:57,272 | INFO | supervised_models | Regression | LinearRegression | MAE = 828.3 | R2 = 0.709
+2026-12-01 02:42:07,502 | INFO | supervised_models | Regression | GradientBoostingRegressor | MAE = 271.8 | R2 = 0.942
+2026-12-01 02:42:10,847 | INFO | supervised_models | Classification | LogisticRegression | Accuracy = 0.961 | Precision = 0.706 | Recall = 0.997 | F1 = 0.827 | ROC AUC = 0.994
+2026-12-01 02:42:21,664 | INFO | supervised_models | Classification | GradientBoostingClassifier | Accuracy = 0.986 | Precision = 0.919 | Recall = 0.934 | F1 = 0.926 | ROC AUC = 0.997
+2026-12-01 02:42:21,664 | INFO | supervised_models | Saved 4 models to capstone_part3/models/ and logged 4 runs to MLflow

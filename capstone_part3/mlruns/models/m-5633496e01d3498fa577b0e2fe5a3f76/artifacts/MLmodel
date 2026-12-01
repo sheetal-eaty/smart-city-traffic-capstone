@@ -1,0 +1,23 @@
+artifact_path: /workspaces/smart-city-traffic-capstone/capstone_part3/mlruns/models/m-5633496e01d3498fa577b0e2fe5a3f76/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-5633496e01d3498fa577b0e2fe5a3f76
+model_size_bytes: 1274
+model_uuid: m-5633496e01d3498fa577b0e2fe5a3f76
+prompts: null
+run_id: 8f543b5221c14aa8b010a8b4b6e8e0d3
+utc_time_created: '2026-12-01 02:42:07.795963'
