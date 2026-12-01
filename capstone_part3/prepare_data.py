@@ -14,7 +14,7 @@ def main():
         handlers=[logging.StreamHandler(), logging.FileHandler("capstone_part3/part3.log", mode="w")],
     )
 
-    df = pd.read_csv("part2_python/traffic_features.csv")
+    df = pd.read_csv("capstone_part2/traffic_features.csv")
     logger.info("Loaded data: %d rows, %d columns", df.shape[0], df.shape[1])
 
     # Congestion category (data-driven quartiles of traffic_volume)

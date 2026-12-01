@@ -46,7 +46,7 @@ def main():
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s | %(levelname)s | %(module)s | %(message)s",
-        handlers=[logging.StreamHandler(), logging.FileHandler("part2_python/pipeline.log", mode="a")],
+        handlers=[logging.StreamHandler(), logging.FileHandler("capstone_part2/pipeline.log", mode="a")],
     )
 
     if len(sys.argv) < 2:
@@ -58,7 +58,7 @@ def main():
     logger.info("Command: %s | Arguments: %s", command, arguments)
 
     try:
-        df = pd.read_csv("part2_python/traffic_features.csv", parse_dates=["date_time"])
+        df = pd.read_csv("capstone_part2/traffic_features.csv", parse_dates=["date_time"])
     except FileNotFoundError:
         logger.error("traffic_features.csv not found - run feature_engineering.py first", exc_info=True)
         sys.exit(1)

@@ -13,12 +13,12 @@ def main():
     logging.basicConfig(
         level=logging.DEBUG if "--debug" in sys.argv else logging.INFO,
         format="%(asctime)s | %(levelname)s | %(module)s | %(message)s",
-        handlers=[logging.StreamHandler(), logging.FileHandler("part2_python/pipeline.log", mode="a")],
+        handlers=[logging.StreamHandler(), logging.FileHandler("capstone_part2/pipeline.log", mode="a")],
     )
 
     # Load the features from Task 2
     try:
-        df = pd.read_csv("part2_python/traffic_features.csv")
+        df = pd.read_csv("capstone_part2/traffic_features.csv")
     except FileNotFoundError:
         logger.error("traffic_features.csv not found - run feature_engineering.py first", exc_info=True)
         sys.exit(1)
@@ -36,7 +36,7 @@ def main():
     plt.xticks(range(24))
     plt.legend()
     plt.grid(alpha=0.3)
-    path = "part2_python/figures/1_traffic_by_hour.png"
+    path = "capstone_part2/figures/1_traffic_by_hour.png"
     plt.savefig(path, dpi=150, bbox_inches="tight")
     plt.close()
     logger.info("Saved figure: %s", path)
@@ -48,7 +48,7 @@ def main():
     plt.title("Average Traffic Volume by Weather Condition")
     plt.xlabel("Average traffic volume (vehicles/hour)")
     plt.ylabel("Weather")
-    path = "part2_python/figures/2_traffic_by_weather.png"
+    path = "capstone_part2/figures/2_traffic_by_weather.png"
     plt.savefig(path, dpi=150, bbox_inches="tight")
     plt.close()
     logger.info("Saved figure: %s", path)
@@ -59,7 +59,7 @@ def main():
     plt.title("Temperature vs Traffic Volume")
     plt.xlabel("Temperature (°C)")
     plt.ylabel("Traffic volume (vehicles/hour)")
-    path = "part2_python/figures/3_temperature_vs_traffic.png"
+    path = "capstone_part2/figures/3_temperature_vs_traffic.png"
     plt.savefig(path, dpi=150, bbox_inches="tight")
     plt.close()
     logger.info("Saved figure: %s", path)

@@ -23,7 +23,7 @@ def main():
     logging.basicConfig(
         level=logging.DEBUG if "--debug" in sys.argv else logging.INFO,
         format="%(asctime)s | %(levelname)s | %(module)s | %(message)s",
-        handlers=[logging.StreamHandler(), logging.FileHandler("part2_python/pipeline.log", mode="w")],
+        handlers=[logging.StreamHandler(), logging.FileHandler("capstone_part2/pipeline.log", mode="w")],
     )
 
     # 1. Load
@@ -67,7 +67,7 @@ def main():
     df = df.drop(columns="month")
 
     # 7. Save
-    df.to_csv("part2_python/cleaned_traffic.csv", index=False)
+    df.to_csv("capstone_part2/cleaned_traffic.csv", index=False)
     logger.info("Saved cleaned data: %d rows, %d columns", df.shape[0], df.shape[1])
 
 

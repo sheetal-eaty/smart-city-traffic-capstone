@@ -6,7 +6,7 @@ makes charts, and provides a small command-line app for querying traffic.
 ## Project structure
 
 ```
-part2_python/
+capstone_part2/
 ├── pipeline.py               # Task 1: load, check and clean the raw data
 ├── feature_engineering.py    # Task 2: create ML-ready features
 ├── visualizations.py         # Task 3: make and save 3 charts
@@ -33,23 +33,23 @@ Run the scripts **from the top folder of the repository**, in this order
 (each one uses the output of the one before):
 
 ```bash
-python part2_python/pipeline.py
-python part2_python/feature_engineering.py
-python part2_python/visualizations.py
+python capstone_part2/pipeline.py
+python capstone_part2/feature_engineering.py
+python capstone_part2/visualizations.py
 ```
 
 Add `--debug` to any of them to also see DEBUG messages, for example:
 
 ```bash
-python part2_python/pipeline.py --debug
+python capstone_part2/pipeline.py --debug
 ```
 
 ## Command-line app
 
 ```bash
-python part2_python/cli_app/traffic_cli.py date 2016-09-05   # traffic on one date
-python part2_python/cli_app/traffic_cli.py peak              # top 5 busiest hours
-python part2_python/cli_app/traffic_cli.py compare           # weekday vs weekend traffic
+python capstone_part2/cli_app/traffic_cli.py date 2016-09-05   # traffic on one date
+python capstone_part2/cli_app/traffic_cli.py peak              # top 5 busiest hours
+python capstone_part2/cli_app/traffic_cli.py compare           # weekday vs weekend traffic
 ```
 
 Wrong input (for example `date 05/09/2016` or an unknown command) gives a clear ERROR message
@@ -60,7 +60,7 @@ instead of crashing.
 - Every file creates its own logger with `logging.getLogger(__name__)`.
 - The handlers are set up only inside each script's `main()` function, which runs only when
   that script is started directly (`if __name__ == "__main__":`).
-- Logs are written to **both the console and `part2_python/pipeline.log`**.
+- Logs are written to **both the console and `capstone_part2/pipeline.log`**.
   `pipeline.py` starts a fresh log file; the other scripts add to the end of it.
 - Each log line shows: **timestamp | level | module name | message**, for example:
 

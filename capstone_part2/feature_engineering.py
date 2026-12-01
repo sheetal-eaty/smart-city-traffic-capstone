@@ -14,12 +14,12 @@ def main():
     logging.basicConfig(
         level=logging.DEBUG if "--debug" in sys.argv else logging.INFO,
         format="%(asctime)s | %(levelname)s | %(module)s | %(message)s",
-        handlers=[logging.StreamHandler(), logging.FileHandler("part2_python/pipeline.log", mode="a")],
+        handlers=[logging.StreamHandler(), logging.FileHandler("capstone_part2/pipeline.log", mode="a")],
     )
 
     # Load the cleaned data from Task 1
     try:
-        df = pd.read_csv("part2_python/cleaned_traffic.csv", parse_dates=["date_time"])
+        df = pd.read_csv("capstone_part2/cleaned_traffic.csv", parse_dates=["date_time"])
     except FileNotFoundError:
         logger.error("cleaned_traffic.csv not found - run pipeline.py first", exc_info=True)
         sys.exit(1)
@@ -59,7 +59,7 @@ def main():
     logger.info("Added congestion_category (Low/Medium/High/Severe) using traffic volume quartiles")
 
     # Save
-    df.to_csv("part2_python/traffic_features.csv", index=False)
+    df.to_csv("capstone_part2/traffic_features.csv", index=False)
     logger.info("Shape AFTER feature engineering: %d rows, %d columns", df.shape[0], df.shape[1])
 
 

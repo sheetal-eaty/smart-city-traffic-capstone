@@ -1,0 +1,18 @@
+2026-12-01 06:45:26,912 | INFO | pipeline | Loaded data: 48204 rows, 9 columns
+2026-12-01 06:45:26,913 | INFO | pipeline | All expected columns found
+2026-12-01 06:45:26,930 | WARNING | pipeline | Changed weather_description to lower case to fix inconsistent capitals
+2026-12-01 06:45:26,949 | INFO | pipeline | Converted date_time to datetime
+2026-12-01 06:45:26,964 | WARNING | pipeline | Dropped 7629 duplicate rows (same hour recorded more than once)
+2026-12-01 06:45:26,994 | WARNING | pipeline | Replaced 10 impossible temp values with the monthly median
+2026-12-01 06:45:26,995 | WARNING | pipeline | Replaced 1 impossible rain_1h values with the monthly median
+2026-12-01 06:45:27,236 | INFO | pipeline | Saved cleaned data: 40575 rows, 9 columns
+2026-12-01 06:45:27,807 | INFO | feature_engineering | Shape BEFORE feature engineering: 40575 rows, 9 columns
+2026-12-01 06:45:27,813 | INFO | feature_engineering | Added time features: hour, day_of_week, is_weekend, hour_sin, hour_cos
+2026-12-01 06:45:27,827 | INFO | feature_engineering | Added weather features: 11 one-hot weather columns, is_raining, is_low_visibility
+2026-12-01 06:45:27,830 | INFO | feature_engineering | Added scaled features: temp_scaled, clouds_all_scaled
+2026-12-01 06:45:27,833 | INFO | feature_engineering | Added congestion_category (Low/Medium/High/Severe) using traffic volume quartiles
+2026-12-01 06:45:28,357 | INFO | feature_engineering | Shape AFTER feature engineering: 40575 rows, 30 columns
+2026-12-01 06:45:32,343 | INFO | visualizations | Loaded features: 40575 rows, 30 columns
+2026-12-01 06:45:33,232 | INFO | visualizations | Saved figure: capstone_part2/figures/1_traffic_by_hour.png
+2026-12-01 06:45:33,563 | INFO | visualizations | Saved figure: capstone_part2/figures/2_traffic_by_weather.png
+2026-12-01 06:45:33,906 | INFO | visualizations | Saved figure: capstone_part2/figures/3_temperature_vs_traffic.png
