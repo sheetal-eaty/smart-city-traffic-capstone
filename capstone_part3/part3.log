@@ -8,3 +8,22 @@
 2026-12-01 02:42:10,847 | INFO | supervised_models | Classification | LogisticRegression | Accuracy = 0.961 | Precision = 0.706 | Recall = 0.997 | F1 = 0.827 | ROC AUC = 0.994
 2026-12-01 02:42:21,664 | INFO | supervised_models | Classification | GradientBoostingClassifier | Accuracy = 0.986 | Precision = 0.919 | Recall = 0.934 | F1 = 0.926 | ROC AUC = 0.997
 2026-12-01 02:42:21,664 | INFO | supervised_models | Saved 4 models to capstone_part3/models/ and logged 4 runs to MLflow
+2026-12-01 02:44:26,466 | INFO | unsupervised | Loaded data: 40575 rows
+2026-12-01 02:44:26,776 | INFO | unsupervised | Cluster 0 | avg hour 9.5 | avg weather severity 1.9 | avg traffic 2914 | 6392 rows
+2026-12-01 02:44:26,776 | INFO | unsupervised | Cluster 1 | avg hour 12.4 | avg weather severity 0.2 | avg traffic 5107 | 16471 rows
+2026-12-01 02:44:26,777 | INFO | unsupervised | Cluster 2 | avg hour 20.6 | avg weather severity 0.2 | avg traffic 2660 | 8480 rows
+2026-12-01 02:44:26,777 | INFO | unsupervised | Cluster 3 | avg hour 3.0 | avg weather severity 0.2 | avg traffic 890 | 9232 rows
+2026-12-01 02:44:26,777 | INFO | unsupervised | Saved cluster summary to capstone_part3/kmeans_clusters.csv
+2026-12-01 02:44:26,834 | INFO | unsupervised | Rule: IF day=Weekend AND time=Evening_rush THEN congestion=High | confidence 0.85 | lift 3.41
+2026-12-01 02:44:26,834 | INFO | unsupervised | Rule: IF day=Weekend AND time=Midday AND weather=Clouds THEN congestion=High | confidence 0.81 | lift 3.24
+2026-12-01 02:44:26,835 | INFO | unsupervised | Rule: IF day=Weekend AND time=Midday THEN congestion=High | confidence 0.79 | lift 3.16
+2026-12-01 02:44:26,835 | INFO | unsupervised | Rule: IF day=Weekend AND time=Night THEN congestion=Low | confidence 0.90 | lift 3.59
+2026-12-01 02:44:26,835 | INFO | unsupervised | Rule: IF day=Weekend AND time=Night AND weather=Clear THEN congestion=Low | confidence 0.88 | lift 3.52
+2026-12-01 02:44:26,836 | INFO | unsupervised | Rule: IF time=Night AND weather=Clouds THEN congestion=Low | confidence 0.86 | lift 3.44
+2026-12-01 02:44:26,836 | INFO | unsupervised | Rule: IF time=Evening AND weather=Rain THEN congestion=Medium | confidence 0.81 | lift 3.24
+2026-12-01 02:44:26,836 | INFO | unsupervised | Rule: IF day=Weekday AND time=Evening AND weather=Clouds THEN congestion=Medium | confidence 0.78 | lift 3.13
+2026-12-01 02:44:26,836 | INFO | unsupervised | Rule: IF time=Evening AND weather=Clouds THEN congestion=Medium | confidence 0.78 | lift 3.10
+2026-12-01 02:44:26,837 | INFO | unsupervised | Rule: IF day=Weekday AND time=Morning_rush AND weather=Clear THEN congestion=Severe | confidence 0.84 | lift 3.37
+2026-12-01 02:44:26,837 | INFO | unsupervised | Rule: IF day=Weekday AND time=Morning_rush THEN congestion=Severe | confidence 0.82 | lift 3.29
+2026-12-01 02:44:26,837 | INFO | unsupervised | Rule: IF day=Weekday AND time=Morning_rush AND weather=Clouds THEN congestion=Severe | confidence 0.81 | lift 3.25
+2026-12-01 02:44:26,837 | INFO | unsupervised | Saved top rules to capstone_part3/association_rules.csv

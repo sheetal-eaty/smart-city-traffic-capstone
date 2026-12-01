@@ -1,0 +1,13 @@
+antecedents,congestion,support,confidence,lift
+day=Weekend AND time=Evening_rush,congestion=High,0.04,0.852,3.408
+day=Weekend AND time=Midday AND weather=Clouds,congestion=High,0.021,0.809,3.236
+day=Weekend AND time=Midday,congestion=High,0.047,0.79,3.16
+day=Weekend AND time=Night,congestion=Low,0.064,0.896,3.585
+day=Weekend AND time=Night AND weather=Clear,congestion=Low,0.027,0.88,3.52
+time=Night AND weather=Clouds,congestion=Low,0.059,0.86,3.438
+time=Evening AND weather=Rain,congestion=Medium,0.02,0.81,3.24
+day=Weekday AND time=Evening AND weather=Clouds,congestion=Medium,0.045,0.783,3.133
+time=Evening AND weather=Clouds,congestion=Medium,0.062,0.776,3.104
+day=Weekday AND time=Morning_rush AND weather=Clear,congestion=Severe,0.029,0.844,3.375
+day=Weekday AND time=Morning_rush,congestion=Severe,0.097,0.824,3.295
+day=Weekday AND time=Morning_rush AND weather=Clouds,congestion=Severe,0.032,0.813,3.251
