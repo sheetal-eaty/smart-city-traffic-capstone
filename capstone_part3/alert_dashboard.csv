@@ -1,0 +1,13 @@
+month,rows,MAE,error_vs_baseline,temp_shift_c,status,reason
+2017-10,126,274.0,1.0,-9.3,ALERT / Requires investigation,temperature drift (-9.3 C)
+2017-11,716,304.5,1.12,-2.3,PASS / Normal,
+2017-12,740,352.3,1.29,-0.8,ALERT / Requires investigation,error drift (1.29x baseline)
+2018-01,742,347.3,1.27,-0.1,ALERT / Requires investigation,error drift (1.27x baseline)
+2018-02,672,284.2,1.04,-2.4,PASS / Normal,
+2018-03,733,267.8,0.98,0.4,PASS / Normal,
+2018-04,720,329.9,1.21,-4.3,PASS / Normal,
+2018-05,743,249.0,0.91,4.3,PASS / Normal,
+2018-06,719,186.6,0.68,1.7,PASS / Normal,
+2018-07,744,236.6,0.87,0.2,PASS / Normal,
+2018-08,740,184.6,0.68,1.1,PASS / Normal,
+2018-09,720,246.9,0.9,-0.8,PASS / Normal,

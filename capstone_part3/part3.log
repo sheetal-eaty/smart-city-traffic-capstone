@@ -64,3 +64,16 @@
 2026-12-01 03:21:26,911 | INFO | monitoring | 2018-08 | MAE 184.6 (0.68x baseline) | temperature shift +1.1 C
 2026-12-01 03:21:26,918 | INFO | monitoring | 2018-09 | MAE 246.9 (0.90x baseline) | temperature shift -0.8 C
 2026-12-01 03:21:26,921 | INFO | monitoring | Saved monitoring results to capstone_part3/monitoring_report.csv
+2026-12-01 03:22:28,379 | WARNING | alerting | 2017-10 | ALERT / Requires investigation | temperature drift (-9.3 C)
+2026-12-01 03:22:28,379 | INFO | alerting | 2017-11 | PASS / Normal
+2026-12-01 03:22:28,380 | WARNING | alerting | 2017-12 | ALERT / Requires investigation | error drift (1.29x baseline)
+2026-12-01 03:22:28,380 | WARNING | alerting | 2018-01 | ALERT / Requires investigation | error drift (1.27x baseline)
+2026-12-01 03:22:28,380 | INFO | alerting | 2018-02 | PASS / Normal
+2026-12-01 03:22:28,380 | INFO | alerting | 2018-03 | PASS / Normal
+2026-12-01 03:22:28,381 | INFO | alerting | 2018-04 | PASS / Normal
+2026-12-01 03:22:28,381 | INFO | alerting | 2018-05 | PASS / Normal
+2026-12-01 03:22:28,381 | INFO | alerting | 2018-06 | PASS / Normal
+2026-12-01 03:22:28,381 | INFO | alerting | 2018-07 | PASS / Normal
+2026-12-01 03:22:28,382 | INFO | alerting | 2018-08 | PASS / Normal
+2026-12-01 03:22:28,382 | INFO | alerting | 2018-09 | PASS / Normal
+2026-12-01 03:22:28,385 | INFO | alerting | Saved alert dashboard to capstone_part3/alert_dashboard.csv
