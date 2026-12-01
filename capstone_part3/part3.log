@@ -45,3 +45,8 @@
 2026-12-01 02:57:01,880 | INFO | api | API started: loaded regression_GradientBoostingRegressor model
 2026-12-01 02:57:07,974 | INFO | api | Prediction request: {'hour': 8, 'day_of_week': 1, 'is_holiday': 0, 'temp_celsius': 15.0, 'clouds_percent': 40.0, 'weather': 'Clear', 'rain_mm': 0.0}
 2026-12-01 02:57:08,005 | INFO | api | Predicted traffic volume: 5816 vehicles/hour
+2026-12-01 03:19:58,426 | INFO | model_versions | Model version: classification_GradientBoostingClassifier | trained 2026-12-01 02:42:10
+2026-12-01 03:19:58,427 | INFO | model_versions | Model version: classification_LogisticRegression | trained 2026-12-01 02:42:07
+2026-12-01 03:19:58,427 | INFO | model_versions | Model version: regression_GradientBoostingRegressor | trained 2026-12-01 02:41:57
+2026-12-01 03:19:58,428 | INFO | model_versions | Model version: regression_LinearRegression | trained 2026-12-01 02:41:50
+2026-12-01 03:19:58,430 | INFO | model_versions | Saved 4 model versions to capstone_part3/model_versions.csv

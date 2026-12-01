@@ -1,0 +1,5 @@
+model_version,start_time,f1,recall,accuracy,roc_auc,precision,R2,MAE
+classification_GradientBoostingClassifier,2026-12-01 02:42:10.848+00:00,0.926,0.934,0.986,0.997,0.919,,
+classification_LogisticRegression,2026-12-01 02:42:07.503+00:00,0.827,0.997,0.961,0.994,0.706,,
+regression_GradientBoostingRegressor,2026-12-01 02:41:57.273+00:00,,,,,,0.942,271.759
+regression_LinearRegression,2026-12-01 02:41:50.316+00:00,,,,,,0.709,828.277
