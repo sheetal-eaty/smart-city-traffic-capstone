@@ -42,3 +42,6 @@
 2026-12-01 02:51:58,627 | INFO | recommendation | Daytime window 09:00-11:00 (avg 3426) | quietest window 06:00-08:00 (avg 1352) | busiest hour 13:00 (avg 4408)
 2026-12-01 02:51:59,091 | INFO | recommendation | Recommendation request | day type: weekday | weather: Snow
 2026-12-01 02:51:59,145 | INFO | recommendation | Daytime window 10:00-12:00 (avg 4273) | quietest window 20:00-22:00 (avg 2563) | busiest hour 16:00 (avg 5657)
+2026-12-01 02:57:01,880 | INFO | api | API started: loaded regression_GradientBoostingRegressor model
+2026-12-01 02:57:07,974 | INFO | api | Prediction request: {'hour': 8, 'day_of_week': 1, 'is_holiday': 0, 'temp_celsius': 15.0, 'clouds_percent': 40.0, 'weather': 'Clear', 'rain_mm': 0.0}
+2026-12-01 02:57:08,005 | INFO | api | Predicted traffic volume: 5816 vehicles/hour
