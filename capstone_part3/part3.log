@@ -50,3 +50,17 @@
 2026-12-01 03:19:58,427 | INFO | model_versions | Model version: regression_GradientBoostingRegressor | trained 2026-12-01 02:41:57
 2026-12-01 03:19:58,428 | INFO | model_versions | Model version: regression_LinearRegression | trained 2026-12-01 02:41:50
 2026-12-01 03:19:58,430 | INFO | model_versions | Saved 4 model versions to capstone_part3/model_versions.csv
+2026-12-01 03:21:26,820 | INFO | monitoring | Baseline error on training period: MAE = 272.9
+2026-12-01 03:21:26,830 | INFO | monitoring | 2017-10 | MAE 274.0 (1.00x baseline) | temperature shift -9.3 C
+2026-12-01 03:21:26,837 | INFO | monitoring | 2017-11 | MAE 304.5 (1.12x baseline) | temperature shift -2.3 C
+2026-12-01 03:21:26,845 | INFO | monitoring | 2017-12 | MAE 352.3 (1.29x baseline) | temperature shift -0.8 C
+2026-12-01 03:21:26,853 | INFO | monitoring | 2018-01 | MAE 347.3 (1.27x baseline) | temperature shift -0.1 C
+2026-12-01 03:21:26,860 | INFO | monitoring | 2018-02 | MAE 284.2 (1.04x baseline) | temperature shift -2.4 C
+2026-12-01 03:21:26,868 | INFO | monitoring | 2018-03 | MAE 267.8 (0.98x baseline) | temperature shift +0.4 C
+2026-12-01 03:21:26,876 | INFO | monitoring | 2018-04 | MAE 329.9 (1.21x baseline) | temperature shift -4.3 C
+2026-12-01 03:21:26,884 | INFO | monitoring | 2018-05 | MAE 249.0 (0.91x baseline) | temperature shift +4.3 C
+2026-12-01 03:21:26,891 | INFO | monitoring | 2018-06 | MAE 186.6 (0.68x baseline) | temperature shift +1.7 C
+2026-12-01 03:21:26,901 | INFO | monitoring | 2018-07 | MAE 236.6 (0.87x baseline) | temperature shift +0.2 C
+2026-12-01 03:21:26,911 | INFO | monitoring | 2018-08 | MAE 184.6 (0.68x baseline) | temperature shift +1.1 C
+2026-12-01 03:21:26,918 | INFO | monitoring | 2018-09 | MAE 246.9 (0.90x baseline) | temperature shift -0.8 C
+2026-12-01 03:21:26,921 | INFO | monitoring | Saved monitoring results to capstone_part3/monitoring_report.csv
